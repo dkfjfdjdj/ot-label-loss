@@ -1,0 +1,137 @@
+{
+ "config": {
+  "modes": [
+   "ot"
+  ],
+  "seeds": [
+   1,
+   2
+  ],
+  "steps": 3000,
+  "batch": 128,
+  "lr": 0.0005,
+  "per_class": 100,
+  "nfes": [
+   1,
+   4,
+   50
+  ],
+  "device": "cuda",
+  "pools": [
+   32,
+   512
+  ],
+  "tag": "_pool_s12"
+ },
+ "classifier_acc": 0.9867000043392181,
+ "rows": [
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 1,
+   "pool": 32,
+   "label_acc": 0.9960000514984131,
+   "straightness": 5.921596746342973e-16,
+   "train_min": 12.859272734324138
+  },
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 4,
+   "pool": 32,
+   "label_acc": 0.9530000686645508,
+   "straightness": 0.033528391271829605,
+   "train_min": 12.859272734324138
+  },
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 50,
+   "pool": 32,
+   "label_acc": 0.921000063419342,
+   "straightness": 0.03160178288817406,
+   "train_min": 12.859272734324138
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 32,
+   "label_acc": 0.9950000643730164,
+   "straightness": 6.782417801791797e-16,
+   "train_min": 12.837727312246958
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 32,
+   "label_acc": 0.9650000333786011,
+   "straightness": 0.033123064786195755,
+   "train_min": 12.837727312246958
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 32,
+   "label_acc": 0.9280000329017639,
+   "straightness": 0.033605799078941345,
+   "train_min": 12.837727312246958
+  },
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.9790000319480896,
+   "straightness": 8.457739915968844e-16,
+   "train_min": 14.063421817620595
+  },
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.8990000486373901,
+   "straightness": 0.024915097281336784,
+   "train_min": 14.063421817620595
+  },
+  {
+   "mode": "ot",
+   "seed": 1,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.8660000562667847,
+   "straightness": 0.024742111563682556,
+   "train_min": 14.063421817620595
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.9800000190734863,
+   "straightness": 6.175298995913397e-16,
+   "train_min": 14.13089832464854
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.9050000309944153,
+   "straightness": 0.024864286184310913,
+   "train_min": 14.13089832464854
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.8560000658035278,
+   "straightness": 0.02685873955488205,
+   "train_min": 14.13089832464854
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "config": {
+  "modes": [
+   "independent",
+   "ot",
+   "classwise"
+  ],
+  "seeds": [
+   2
+  ],
+  "steps": 3000,
+  "batch": 128,
+  "lr": 0.0005,
+  "per_class": 100,
+  "nfes": [
+   1,
+   4,
+   50
+  ],
+  "device": "cuda",
+  "pools": [
+   null
+  ],
+  "tag": "_seed2"
+ },
+ "classifier_acc": 0.9872999966144562,
+ "rows": [
+  {
+   "mode": "independent",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 128,
+   "label_acc": 1.0,
+   "straightness": 6.712922983634318e-16,
+   "train_min": 12.941815308729808
+  },
+  {
+   "mode": "independent",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 128,
+   "label_acc": 0.987000048160553,
+   "straightness": 0.05182649567723274,
+   "train_min": 12.941815308729808
+  },
+  {
+   "mode": "independent",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 128,
+   "label_acc": 0.9760000705718994,
+   "straightness": 0.048081174492836,
+   "train_min": 12.941815308729808
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 128,
+   "label_acc": 0.9850000739097595,
+   "straightness": 4.849010571937877e-16,
+   "train_min": 12.891796453793843
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 128,
+   "label_acc": 0.9300000667572021,
+   "straightness": 0.028582550585269928,
+   "train_min": 12.891796453793843
+  },
+  {
+   "mode": "ot",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 128,
+   "label_acc": 0.8840000629425049,
+   "straightness": 0.029921332374215126,
+   "train_min": 12.891796453793843
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 128,
+   "label_acc": 0.9960000514984131,
+   "straightness": 5.714198082229797e-16,
+   "train_min": 12.843432239691417
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 128,
+   "label_acc": 0.9930000305175781,
+   "straightness": 0.033401086926460266,
+   "train_min": 12.843432239691417
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 128,
+   "label_acc": 0.9810000658035278,
+   "straightness": 0.03388310596346855,
+   "train_min": 12.843432239691417
+  }
+ ]
+}

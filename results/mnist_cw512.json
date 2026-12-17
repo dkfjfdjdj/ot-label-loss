@@ -1,0 +1,110 @@
+{
+ "config": {
+  "modes": [
+   "classwise"
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "steps": 3000,
+  "batch": 128,
+  "lr": 0.0005,
+  "per_class": 100,
+  "nfes": [
+   1,
+   4,
+   50
+  ],
+  "device": "cuda",
+  "pools": [
+   512
+  ],
+  "tag": "_cw512"
+ },
+ "classifier_acc": 0.9870999991893769,
+ "rows": [
+  {
+   "mode": "classwise",
+   "seed": 0,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.9950000643730164,
+   "straightness": 6.30310567974223e-16,
+   "train_min": 13.15012120405833
+  },
+  {
+   "mode": "classwise",
+   "seed": 0,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.987000048160553,
+   "straightness": 0.027821499854326248,
+   "train_min": 13.15012120405833
+  },
+  {
+   "mode": "classwise",
+   "seed": 0,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.9750000238418579,
+   "straightness": 0.027093421667814255,
+   "train_min": 13.15012120405833
+  },
+  {
+   "mode": "classwise",
+   "seed": 1,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.9970000386238098,
+   "straightness": 8.121934762821061e-16,
+   "train_min": 13.137116873264313
+  },
+  {
+   "mode": "classwise",
+   "seed": 1,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.9860000610351562,
+   "straightness": 0.026939209550619125,
+   "train_min": 13.137116873264313
+  },
+  {
+   "mode": "classwise",
+   "seed": 1,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.9690000414848328,
+   "straightness": 0.02667941339313984,
+   "train_min": 13.137116873264313
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.9960000514984131,
+   "straightness": 4.242545834313435e-16,
+   "train_min": 13.069154691696166
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.987000048160553,
+   "straightness": 0.027452103793621063,
+   "train_min": 13.069154691696166
+  },
+  {
+   "mode": "classwise",
+   "seed": 2,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.9750000238418579,
+   "straightness": 0.02885495126247406,
+   "train_min": 13.069154691696166
+  }
+ ]
+}

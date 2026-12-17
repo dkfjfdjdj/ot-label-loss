@@ -1,0 +1,82 @@
+{
+ "config": {
+  "modes": [
+   "ot"
+  ],
+  "seeds": [
+   0
+  ],
+  "steps": 3000,
+  "batch": 128,
+  "lr": 0.0005,
+  "per_class": 100,
+  "nfes": [
+   1,
+   4,
+   50
+  ],
+  "device": "cuda",
+  "pools": [
+   32,
+   512
+  ],
+  "tag": "_pool"
+ },
+ "classifier_acc": 0.9870999991893769,
+ "rows": [
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 1,
+   "pool": 32,
+   "label_acc": 0.9900000691413879,
+   "straightness": 7.502026818230305e-16,
+   "train_min": 12.806694543361663
+  },
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 4,
+   "pool": 32,
+   "label_acc": 0.9540000557899475,
+   "straightness": 0.03320015221834183,
+   "train_min": 12.806694543361663
+  },
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 50,
+   "pool": 32,
+   "label_acc": 0.9270000457763672,
+   "straightness": 0.03150050342082977,
+   "train_min": 12.806694543361663
+  },
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 1,
+   "pool": 512,
+   "label_acc": 0.968000054359436,
+   "straightness": 5.133547467766318e-16,
+   "train_min": 13.998977883656819
+  },
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 4,
+   "pool": 512,
+   "label_acc": 0.9040000438690186,
+   "straightness": 0.025379350408911705,
+   "train_min": 13.998977883656819
+  },
+  {
+   "mode": "ot",
+   "seed": 0,
+   "nfe": 50,
+   "pool": 512,
+   "label_acc": 0.8570000529289246,
+   "straightness": 0.025321640074253082,
+   "train_min": 13.998977883656819
+  }
+ ]
+}

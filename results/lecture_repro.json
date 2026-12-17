@@ -1,0 +1,30 @@
+{
+ "moon_scale": 1.7,
+ "moon_noise": 0.05,
+ "r1": {
+  "independent": {
+   "cost_mean": 4.856109147071838,
+   "cost_std": 0.5454998241475983,
+   "meet_mean": 37.28,
+   "meet_std": 7.005826146858056,
+   "lecture_cost": 4.81,
+   "lecture_meet": 27
+  },
+  "minibatch OT, B=16": {
+   "cost_mean": 1.3009718594551087,
+   "cost_std": 0.22765543898079285,
+   "meet_mean": 11.972,
+   "meet_std": 3.4611004030510295,
+   "lecture_cost": 0.99,
+   "lecture_meet": 12
+  },
+  "full OT": {
+   "cost_mean": 0.8146683095097542,
+   "cost_std": 0.176399828788181,
+   "meet_mean": 2.2,
+   "meet_std": 1.4979986648859205,
+   "lecture_cost": 0.75,
+   "lecture_meet": 3
+  }
+ }
+}
